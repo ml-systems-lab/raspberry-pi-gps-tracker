@@ -1,0 +1,14 @@
+Independent synthetic GPS demonstration
+test_bad_checksum (__main__.TestGpsDemo.test_bad_checksum) ... ok
+test_bad_coordinates (__main__.TestGpsDemo.test_bad_coordinates) ... ok
+test_known_checksum (__main__.TestGpsDemo.test_known_checksum) ... ok
+test_no_fix (__main__.TestGpsDemo.test_no_fix) ... ok
+test_south_west (__main__.TestGpsDemo.test_south_west) ... ok
+test_synthetic_north_east (__main__.TestGpsDemo.test_synthetic_north_east) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+Line 4: rejected (checksum mismatch)
+Accepted fixes: 2 | skipped/no-fix: 1 | invalid: 1

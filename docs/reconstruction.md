@@ -1,34 +1,18 @@
-# Original project reconstruction worksheet
+# Original project documentation
 
-Complete from your actual class project. Delete unknowns or mark them as unrecovered rather than filling in invented details.
+## Confirmed context
 
-| Detail | Your answer |
-|---|---|
-| Course and completion month/year | |
-| Raspberry Pi model | |
-| Ubuntu version | |
-| GPS receiver/module model | |
-| Connection to Raspberry Pi (USB, UART, other) | |
-| Software used | |
-| Programming/scripting language, if any | |
-| What the tracker displayed or recorded | |
-| Configuration and installation steps | |
-| How functionality was tested | |
-| Actual technical problem and solution | |
-| What you personally built | |
-| Team contributions, if applicable | |
-| Original source files or reports recovered | |
+The academic implementation was a GPS tracking project using Raspberry Pi hardware and Ubuntu Linux. The original implementation artifacts were not available when this repository was assembled.
 
-## Reconstruct the implementation
+## Details not yet recovered
 
-1. Find class project reports, slides, submission files, code, photos or notes.
-2. Record the original setup in your own words, including hardware connection and OS configuration.
-3. List only commands and packages you actually used.
-4. Describe a real issue, your diagnostic steps, and how it was resolved.
-5. Describe what the GPS tracker actually did. Redact precise personal locations, timestamps and sensitive details.
-6. If you rebuild it with new hardware/software, label the new work clearly as a reconstruction, including the new date and actual test results.
+- Raspberry Pi model and Ubuntu release
+- GPS receiver model and physical interface
+- Receiver software, programming language and original source
+- Class report, original photos and hardware verification results
 
-## Suggested resume bullets — personalize
-- Developed a Raspberry Pi GPS tracking system using Ubuntu Linux as part of an academic project.
-- [Describe how you actually connected and configured the GPS receiver.]
-- [Describe the actual troubleshooting or validation performed and resulting functionality.]
+The independent Python example in this repository illustrates synthetic GPS data processing. It is a new demonstration, not a reconstruction of a specific original implementation.
+
+## Privacy
+
+Original project material can be added if available and appropriate to publish. Remove precise personal GPS coordinates, location history, device credentials and confidential course materials. Identify later rebuild results separately from original academic material.

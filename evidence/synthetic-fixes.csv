@@ -1,0 +1,3 @@
+utc,latitude,longitude,quality,satellites,altitude_m
+000000,0.01,0.01,1,5,0.0
+000001,-0.01,-0.01,1,6,0.0
