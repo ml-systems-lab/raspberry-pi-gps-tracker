@@ -1,0 +1,7 @@
+digraph GPS {
+graph [bgcolor="white",pad=0.3,rankdir=LR,label="GPS tracker • conceptual reconstruction",labelloc=t,fontsize=20,fontname="Arial"];
+node [shape=box,style="rounded,filled",fillcolor="#eef5ff",color="#3564a2",fontname="Arial",fontsize=12,margin="0.16,0.12"];
+edge [color="#64748b",fontname="Arial",fontsize=10];
+gps [label="GPS receiver\nModel unconfirmed"]; pi [label="Raspberry Pi\nUbuntu Linux"]; output [label="Tracking functionality\nOriginal output details unrecovered",fillcolor="#e8f2e9",color="#497e50"];
+gps -> pi [label="Interface unconfirmed"]; pi -> output;
+}
